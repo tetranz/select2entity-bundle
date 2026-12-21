@@ -101,7 +101,7 @@
                             response = {};
                         params.page = params.page || 1;
 
-                        if ($.isArray(data)) {
+                        if (Array.isArray(data)) {
                             results = data;
                         } else if (typeof data === 'object') {
                             // assume remote result was proper object
